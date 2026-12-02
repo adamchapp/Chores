@@ -1,6 +1,12 @@
 # Chores — Product & Technical Plan (v1)
 
-> Status: **Draft for review** · Last updated: 2026-11-04
+> Status: **Long-term vision** · Last updated: 2026-11-04
+>
+> **Note (2026-12-02):** This document describes where the product might end up.
+> It is *not* the build plan. What gets built, and in what order, is decided in
+> [docs/backlog](backlog/README.md). Technical choices here (stack, hosting,
+> data model) are early ideas only. Each one is decided when a slice first needs
+> it. Where the backlog and this plan disagree, the backlog wins.
 
 A mobile-first web app (PWA) that turns household chores into a family RPG.
 Parents set chores; kids complete them, submit photo proof, and earn XP and
