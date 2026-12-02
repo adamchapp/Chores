@@ -11,8 +11,8 @@ in order.
 
 | # | Slice | Issue | Depends on | Status |
 |---|---|---|---|---|
-| D01 | [Decide how to build the Android app](D01-android-tech-choice.md) | [#3](https://github.com/adamchapp/Chores/issues/3) | — | Open decision |
-| [S01](S01-egg-and-daily-chores.md) | Egg + daily chores | [#4](https://github.com/adamchapp/Chores/issues/4) | D01 | Draft (needs D01 + answers to its open questions) |
+| D01 | [Decide how to build the Android app](D01-android-tech-choice.md) | [#3](https://github.com/adamchapp/Chores/issues/3) | — | Decided: Expo |
+| [S01](S01-egg-and-daily-chores.md) | Egg + daily chores | [#4](https://github.com/adamchapp/Chores/issues/4) | D01 | Draft (needs answers to its open questions) |
 | [A01](A01-pet-art.md) | Pet art: egg, hatchling and later stages | [#5](https://github.com/adamchapp/Chores/issues/5) | — | Needed before S02 |
 | [S02](S02-hatching.md) | Hatching | [#6](https://github.com/adamchapp/Chores/issues/6) | S01, A01 | Draft |
 | [S03](S03-growth-stages.md) | Growth stages | [#7](https://github.com/adamchapp/Chores/issues/7) | S02 | Draft |

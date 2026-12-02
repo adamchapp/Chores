@@ -3,6 +3,16 @@
 Product and technical decisions, newest first. Significant technical choices
 also get an ADR once there's code to apply them to.
 
+## 2026-12-02: Android app built with Expo
+
+**Decision:** The kid's app is built with **Expo (React Native, TypeScript)**.
+Chosen over a PWA (less app-like, browser storage can be cleared) and native
+Kotlin (Android only). Rationale, accepted costs and follow-ups are in
+[D01](D01-android-tech-choice.md). An ADR is written alongside the first code.
+
+**Still to decide when S01 needs it:** how the app is installed on the kid's
+phone (sideloaded APK or Play Store internal testing), and cloud or local builds.
+
 ## 2026-12-02: Requirements interview (reset to incremental delivery)
 
 | Topic | Decision |
@@ -22,10 +32,6 @@ also get an ADR once there's code to apply them to.
 | Art | **Decent art from the start.** The art task A01 comes before hatching (S02). |
 | Backlog | Markdown specs in `docs/backlog/` plus a GitHub issue per slice. |
 | Previous setup (PR #1) | Closed without merging. The branch `ccr-b63198bc-3ar6l2` is kept for reference only. |
-
-### Still open
-
-- **How to build the Android app** (Expo / PWA / native Kotlin): see [D01](D01-android-tech-choice.md). Leaning towards Expo.
 
 ## 2026-11-04: Initial planning
 

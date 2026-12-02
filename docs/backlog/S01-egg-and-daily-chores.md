@@ -1,6 +1,6 @@
 # S01: Egg + daily chores
 
-- **Status:** Draft (ready once D01 is decided and the open questions are answered)
+- **Status:** Draft (ready once the open questions are answered; D01 decided: Expo)
 - **Issue:** [#4](https://github.com/adamchapp/Chores/issues/4)
 - **Depends on:** D01
 
