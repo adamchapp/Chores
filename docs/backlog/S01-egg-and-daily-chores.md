@@ -1,7 +1,7 @@
 # S01: Egg + daily chores
 
 - **Status:** Draft (ready once D01 is decided and the open questions are answered)
-- **Issue:** #
+- **Issue:** [#4](https://github.com/adamchapp/Chores/issues/4)
 - **Depends on:** D01
 
 ## Story

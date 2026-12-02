@@ -1,7 +1,7 @@
 # S02: Hatching
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#6](https://github.com/adamchapp/Chores/issues/6)
 - **Depends on:** S01, A01
 
 ## Story

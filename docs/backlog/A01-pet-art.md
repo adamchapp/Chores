@@ -1,7 +1,7 @@
 # A01: Pet art
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#5](https://github.com/adamchapp/Chores/issues/5)
 - **Needed before:** S02 (hatching). Optional for S01.
 
 ## Goal

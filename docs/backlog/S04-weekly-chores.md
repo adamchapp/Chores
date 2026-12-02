@@ -1,7 +1,7 @@
 # S04: Weekly chores
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#8](https://github.com/adamchapp/Chores/issues/8)
 - **Depends on:** S01
 
 ## Story

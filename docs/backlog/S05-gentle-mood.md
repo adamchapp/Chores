@@ -1,7 +1,7 @@
 # S05: Gentle mood
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#9](https://github.com/adamchapp/Chores/issues/9)
 - **Depends on:** S02 (needs a creature, not an egg)
 
 ## Story

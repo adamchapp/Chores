@@ -1,7 +1,7 @@
 # S03: Growth stages
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#7](https://github.com/adamchapp/Chores/issues/7)
 - **Depends on:** S02
 
 ## Story

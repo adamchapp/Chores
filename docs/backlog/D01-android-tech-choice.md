@@ -1,7 +1,7 @@
 # D01: Decide how to build the Android app
 
 - **Status:** Open decision
-- **Issue:** #
+- **Issue:** [#3](https://github.com/adamchapp/Chores/issues/3)
 - **Blocks:** S01
 
 ## Question

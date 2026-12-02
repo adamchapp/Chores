@@ -1,7 +1,7 @@
 # S06: Parent edits chores on the kid's device
 
 - **Status:** Draft
-- **Issue:** #
+- **Issue:** [#10](https://github.com/adamchapp/Chores/issues/10)
 - **Depends on:** S01 (S04 if weekly chores can be edited too)
 
 ## Story
